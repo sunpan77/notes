@@ -3,7 +3,7 @@
   "templateContent": "# {{title}}\n\n## Metadata\nCiteKey:: {{citekey}}\nAuthor:: {{author}}\ndate:: {{date}}\nJournal:: {{publicationTitle}}  \nTags:: {{tags}};  \nDOI:: {{DOI}}\nWork::\n\n## Files and Links\nzotero entry:: {{localLibrary}}\nopen pdf:: {{pdf}}\n\n## Abstract\n{{abstractNote}}\n\n\n----\n\n\n## Comments\n{{UserNotes}}\n\n\n----\n\n\n## Extracted Annotations\n{{PDFNotes}}",
   "templatePath": "",
   "templateType": "Custom",
-  "lastUpdateDate": "1995-12-16T19:24:00.000Z",
+  "lastUpdateDate": "2025-11-21T02:47:46.133Z",
   "updateLibrary": "Only update existing notes",
   "exportPath": "文献笔记/",
   "exportTitle": "@{{citeKey}}",
